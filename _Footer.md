@@ -1,0 +1,1 @@
+note: all tables will have a created_at and updated_at column
