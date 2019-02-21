@@ -6,8 +6,7 @@
         id: 1,
         symbol: "LION",
         name: "Lannister Enterprises",
-        about: "Lannister Enterprises has recently become the largest company the Realm has ever 
-                seen. Their ethics have come in to question in light of recent scandals.",
+        about: "Lannister Enterprises has recently become the largest company the Realm has ever seen. Their ethics have come in to question in light of recent scandals.",
         c_suite: "Cersei Lannister, Jamie Lannister"
         founded: "era of the First Men",
         hq: "Casterly Rock",
@@ -21,9 +20,7 @@
         id: 2,
         symbol: "FREE",
         name: "Free Folk, Inc.",
-        about: "Free Folk, Inc. was born out of a misunderstanding. By adapting to extreme competition 
-                and geographical conditional, they have pioneered the business strategy of disruption 
-                through innovation.",
+        about: "Free Folk, Inc. was born out of a misunderstanding. Their business continues to shrink due to increasingly fierce competition and geographical conditions.",
         c_suite: "Mance Rayder, Lord of Bones, Tormund Giantsbane"
         founded: "era of the First Men",
         hq: "Hardhome",
