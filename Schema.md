@@ -33,18 +33,17 @@
 + index on `symbol, unique: true`
 
 ## `trades`
-| **column name**  | **data type** | **details**           |
-|:-----------------|:-------------:|:----------------------|
-| `id`             | integer       | not null, primary key |
-| `user_id`        | integer       | not null, indexed     |
-| `stock_id`       | integer       | not null, indexed     |
-| `price`          | integer       | not null              |
-| `share_qty`      | integer       | not null              |
-| `order_type`     | string        | not null              |
+| **column name**  | **data type** | **details**                    |
+|:-----------------|:-------------:|:-------------------------------|
+| `id`             | integer       | not null, primary key          |
+| `user_id`        | integer       | not null, indexed, foreign key |
+| `stock_id`       | integer       | not null, indexed  foreign key |
+| `price`          | integer       | not null                       |
+| `share_qty`      | integer       | not null                       |
+| `order_type`     | string        | not null                       |
 
 + `user_id` references `users`
 + `stock_id` references `stocks`
-+ `price_id` references `companies`
 + index on `user_id`
 + index on `stock_id`
 
