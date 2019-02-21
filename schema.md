@@ -19,7 +19,7 @@
 |:------------------|:---------------:|:--------------------------|
 | `id`              | integer         | not null, primary key     |
 | `symbol`          | string          | not null, indexed, unique |
-| `name`    | string          | not null                  |
+| `name`            | string          | not null                  |
 | `about`           | text            | not null                  |
 | `c_suite`         | string          | not null                  |
 | `founded`         | string          | not null                  |
@@ -37,13 +37,13 @@
 |:-----------------|:-------------:|:-------------------------------|
 | `id`             | integer       | not null, primary key          |
 | `user_id`        | integer       | not null, indexed, foreign key |
-| `stock_id`       | integer       | not null, indexed  foreign key |
+| `company_id`     | integer       | not null, indexed, foreign key |
 | `price`          | integer       | not null                       |
 | `share_qty`      | integer       | not null                       |
 | `order_type`     | string        | not null                       |
 
 + `user_id` references `users`
-+ `stock_id` references `stocks`
++ `company_id` references `companies`
 + index on `user_id`
 + index on `stock_id`
 
