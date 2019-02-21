@@ -1,30 +1,30 @@
-_**Database Schema for Robynhood**_
+# Database Schema for Robynhood
 
-`Users`
+## `users`
 
-| **column name**   |**data type**  | **details**               |
-|-------------------|---------------|---------------------------|
-| `id`              | integer       | not null, primary key     |
-| `username`        | string        | not null, indexed         |
-| `email`           | string        | not null, indexed, unique |
-| `password_digest` | string        | not null                  |
-| `session_token`   | string        | not null, indexed, unique |
+| **column name**    | **data type**   | **details**               |
+|:-------------------|:---------------:|:--------------------------|
+| `id`               | integer         | not null, primary key     |
+| `username`         | string          | not null, indexed         |
+| `email`            | string          | not null, indexed, unique |
+| `password_digest`  | string          | not null                  |
+| `session_token`    | string          | not null, indexed, unique |
 
-* index on `username, unique: true`
-* index on `session_token, unique: true`
++ index on `username, unique: true`
++ index on `session_token, unique: true`
 
 
-`Companies`
+## `companies`
 
-| **column name**  | **data type** | **details **              |
-|------------------|---------------|---------------------------|
-| `id`             | integer       | not null, primary key     |
-| `symbol`         | string        | not null, indexed, unique |
-| `company`        | string        | not null                  |
+| **column name**   | **data type**   | **details **              |
+|:------------------|:---------------:|:--------------------------|
+| `id`              | integer         | not null, primary key     |
+| `symbol`          | string          | not null, indexed, unique |
+| `company`         | string          | not null                  |
 
-* index on `symbol, unique: true`
++ index on `symbol, unique: true`
 
-`Trades`
+## `trades`
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
@@ -35,12 +35,12 @@ _**Database Schema for Robynhood**_
 | `share_qty`     | integer       | not null              |
 | `order_type`    | string        | not null              |
 
-* `user_id` references `users`
-* `stock_id` references `stocks`
-* index on `user_id`
-* index on `stock_id`
++ `user_id` references `users`
++ `stock_id` references `stocks`
++ index on `user_id`
++ index on `stock_id`
 
-`Holdings`
+## `holdings`
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
@@ -48,7 +48,7 @@ _**Database Schema for Robynhood**_
 | `user_id`       | integer       | not null, indexed     |
 | `stock_id`      | integer       | not null, indexed     |
 
-* `user_id` references `users`
-* `stock_id` references `stocks`
-* index on `user_id`
-* index on `stock_id`
++ `user_id` references `users`
++ `stock_id` references `stocks`
++ index on `user_id`
++ index on `stock_id`
