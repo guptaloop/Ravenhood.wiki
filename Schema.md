@@ -59,7 +59,7 @@
 + `stock_id` references `stocks`
 + index on `user_id`
 + index on `stock_id`
-
-
-
+ 
+ 
+ 
 **note**: all tables will have a `created_at` and `updated_at` column
