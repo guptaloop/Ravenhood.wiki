@@ -53,7 +53,7 @@
 | `id`            | integer       | not null, primary key |
 | `user_id`       | integer       | not null, indexed     |
 | `stock_id`      | integer       | not null, indexed     |
-| `cash`          | integer       | not null, indexed     |
+| `gold`          | integer       | not null, indexed     |
 
 + `user_id` references `users`
 + `stock_id` references `stocks`
