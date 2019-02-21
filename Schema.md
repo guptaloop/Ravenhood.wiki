@@ -19,14 +19,15 @@
 | `id`              | integer         | not null, primary key     |
 | `symbol`          | string          | not null, indexed, unique |
 | `company`         | string          | not null                  |
-| `ceo`             | string          | not null                  |
-| `date_founded`    | string          | not null                  |
+| `about`           | text            | not null                  |
+| `c_suite`         | string          | not null                  |
+| `founded`         | string          | not null                  |
+| `hq`              | string          | not null                  |
 | `industry`        | string          | not null                  |
 | `exchange`        | string          | not null                  |
-| `market_cap`      | string          | not null                  |
-| `pe_ratio`        | float           | not null                  |
-| `avg_vol`         | string          | not null                  |
-| `price`           | integer         | not null                  |
+| `products`        | string          | not null                  |
+| `employees`       | integer         | not null                  |
+| `valuation`       | integer         | not null                  |
 
 + index on `symbol, unique: true`
 
@@ -36,7 +37,7 @@
 | `id`             | integer       | not null, primary key |
 | `user_id`        | integer       | not null, indexed     |
 | `stock_id`       | integer       | not null, indexed     |
-| `price_id`       | integer       | not null              |
+| `price`          | integer       | not null              |
 | `share_qty`      | integer       | not null              |
 | `order_type`     | string        | not null              |
 
