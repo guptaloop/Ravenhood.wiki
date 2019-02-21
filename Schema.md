@@ -16,7 +16,7 @@
 
 ## `companies`
 
-| **column name**   | **data type**   | **details **              |
+| **column name**   | **data type**   | **details**               |
 |:------------------|:---------------:|:--------------------------|
 | `id`              | integer         | not null, primary key     |
 | `symbol`          | string          | not null, indexed, unique |
@@ -26,14 +26,14 @@
 
 ## `trades`
 
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `user_id`       | integer       | not null, indexed     |
-| `stock_id`      | integer       | not null, indexed     |
-| `price`         | float         | not null              |
-| `share_qty`     | integer       | not null              |
-| `order_type`    | string        | not null              |
+| **column name**  | **data type** | **details**           |
+|:-----------------|:-------------:|:----------------------|
+| `id`             | integer       | not null, primary key |
+| `user_id`        | integer       | not null, indexed     |
+| `stock_id`       | integer       | not null, indexed     |
+| `price`          | float         | not null              |
+| `share_qty`      | integer       | not null              |
+| `order_type`     | string        | not null              |
 
 + `user_id` references `users`
 + `stock_id` references `stocks`
