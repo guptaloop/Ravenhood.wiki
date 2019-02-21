@@ -47,12 +47,13 @@
 + index on `user_id`
 + index on `stock_id`
 
-## `holdings`
+## `portfolio`
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
 | `user_id`       | integer       | not null, indexed     |
 | `stock_id`      | integer       | not null, indexed     |
+| `cash`          | integer       | not null, indexed     |
 
 + `user_id` references `users`
 + `stock_id` references `stocks`
