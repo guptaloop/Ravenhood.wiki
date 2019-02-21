@@ -19,7 +19,7 @@
 |:------------------|:---------------:|:--------------------------|
 | `id`              | integer         | not null, primary key     |
 | `symbol`          | string          | not null, indexed, unique |
-| `company_name`    | string          | not null                  |
+| `name`    | string          | not null                  |
 | `about`           | text            | not null                  |
 | `c_suite`         | string          | not null                  |
 | `founded`         | string          | not null                  |
