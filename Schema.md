@@ -1,6 +1,7 @@
 _**Database Schema for Robynhood**_
 
 `Users`
+
 | **column name**   |**data type**  | **details**               |
 |-------------------|---------------|---------------------------|
 | `id`              | integer       | not null, primary key     |
@@ -14,14 +15,17 @@ _**Database Schema for Robynhood**_
 
 
 `Companies`
+
 | **column name**  | **data type** | **details **              |
 |------------------|---------------|---------------------------|
 | `id`             | integer       | not null, primary key     |
 | `symbol`         | string        | not null, indexed, unique |
 | `company`        | string        | not null                  |
+
 * index on `symbol, unique: true`
 
 `Trades`
+
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
@@ -30,12 +34,14 @@ _**Database Schema for Robynhood**_
 | `price`         | float         | not null              |
 | `share_qty`     | integer       | not null              |
 | `order_type`    | string        | not null              |
+
 * `user_id` references `users`
 * `stock_id` references `stocks`
 * index on `user_id`
 * index on `stock_id`
 
 `Holdings`
+
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
