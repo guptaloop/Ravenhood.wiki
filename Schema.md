@@ -1,7 +1,6 @@
 # Database Schema for Robynhood
 
 ## `users`
-
 | **column name**    | **data type**   | **details**               |
 |:-------------------|:---------------:|:--------------------------|
 | `id`               | integer         | not null, primary key     |
@@ -15,17 +14,23 @@
 
 
 ## `companies`
-
 | **column name**   | **data type**   | **details**               |
 |:------------------|:---------------:|:--------------------------|
 | `id`              | integer         | not null, primary key     |
 | `symbol`          | string          | not null, indexed, unique |
 | `company`         | string          | not null                  |
+| `ceo`             | string          | not null                  |
+| `date_founded`    | string          | not null                  |
+| `industry`        | string          | not null                  |
+| `exchange`        | string          | not null                  |
+| `market_cap`      | string          | not null                  |
+| `pe_ratio`        | string          | not null                  |
+| `avg_vol`         | string          | not null                  |
+| `price`           | string          | not null                  |
 
 + index on `symbol, unique: true`
 
 ## `trades`
-
 | **column name**  | **data type** | **details**           |
 |:-----------------|:-------------:|:----------------------|
 | `id`             | integer       | not null, primary key |
@@ -41,7 +46,6 @@
 + index on `stock_id`
 
 ## `holdings`
-
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
@@ -53,4 +57,6 @@
 + index on `user_id`
 + index on `stock_id`
 
-note: all tables will have a `created_at` and `updated_at` column
+
+
+**note**: all tables will have a `created_at` and `updated_at` column
