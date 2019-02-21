@@ -24,9 +24,9 @@
 | `industry`        | string          | not null                  |
 | `exchange`        | string          | not null                  |
 | `market_cap`      | string          | not null                  |
-| `pe_ratio`        | string          | not null                  |
+| `pe_ratio`        | float           | not null                  |
 | `avg_vol`         | string          | not null                  |
-| `price`           | string          | not null                  |
+| `price`           | integer         | not null                  |
 
 + index on `symbol, unique: true`
 
@@ -36,12 +36,13 @@
 | `id`             | integer       | not null, primary key |
 | `user_id`        | integer       | not null, indexed     |
 | `stock_id`       | integer       | not null, indexed     |
-| `price`          | float         | not null              |
+| `price_id`       | integer       | not null              |
 | `share_qty`      | integer       | not null              |
 | `order_type`     | string        | not null              |
 
 + `user_id` references `users`
 + `stock_id` references `stocks`
++ `price_id` references `companies`
 + index on `user_id`
 + index on `stock_id`
 
