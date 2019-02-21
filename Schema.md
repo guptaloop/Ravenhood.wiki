@@ -1,4 +1,4 @@
-# Database Schema for Robynhood
+# Database Schema
 
 ## `users`
 | **column name**    | **data type**   | **details**               |
