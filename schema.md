@@ -47,7 +47,7 @@
 + index on `user_id`
 + index on `stock_id`
 
-## `portfolio`
+## `holdings`
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
