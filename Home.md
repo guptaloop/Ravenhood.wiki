@@ -2,7 +2,7 @@ Welcome to the Robynhood wiki!
 
 # Robynhood Design Docs
 
-_live link coming soon!_
+_Robynhood launch date: soon!_
 
 * [MVP List](https://github.com/guptaloop/Robynhood/wiki/mvp-list)
 * [Schema](https://github.com/guptaloop/Robynhood/wiki/schema)
