@@ -12,3 +12,19 @@
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
+
+### `stocks`
+* `GET /api/stocks` - return multiple stocks (companies)
+* `GET /api/stocks/:id` - return 1 stock (company)
+
+### `trades`
+* `GET /api/trades` - returns all trades made by current user
+* `GET /api/trades/:id` - returns 1 trade made by current user
+* `POST /api/trades` - adds a trade for current user
+* `PATCH /api/trades/:id` - edits a trade
+* `DELETE /api/trades/:id` - removes a trade
+
+### `holdings`
+* `GET /api/holdings` - returns all stocks current user's watchlist
+* `POST /api/holdings` - adds stock to current user's watchlist
+* `DELETE /api/holdings/:id` - removes stock from current user's watchlist
