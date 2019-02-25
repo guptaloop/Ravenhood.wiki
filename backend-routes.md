@@ -28,3 +28,6 @@
 * `GET /api/holdings` - returns all stocks current user's watchlist
 * `POST /api/holdings` - adds stock to current user's watchlist
 * `DELETE /api/holdings/:id` - removes stock from current user's watchlist
+
+### `news`
+* `GET /api/news` - returns all relevant news
