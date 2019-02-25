@@ -14,7 +14,7 @@
 + index on `session_token, unique: true`
 
 
-## `companies`
+## `stocks`
 | **column name**   | **data type**   | **details**               |
 |:------------------|:---------------:|:--------------------------|
 | `id`              | integer         | not null, primary key     |
@@ -37,15 +37,15 @@
 |:-----------------|:-------------:|:-------------------------------|
 | `id`             | integer       | not null, primary key          |
 | `user_id`        | integer       | not null, indexed, foreign key |
-| `company_id`     | integer       | not null, indexed, foreign key |
+| `stock_id`       | integer       | not null, indexed, foreign key |
 | `price`          | integer       | not null                       |
 | `share_qty`      | integer       | not null                       |
 | `order_type`     | string        | not null                       |
 
 + `user_id` references `users`
-+ `company_id` references `companies`
++ `stock_id` references `stock`
 + index on `user_id`
-+ index on `company_id`
++ index on `stock_id`
 
 ## `holdings`
 | **column name** | **data type** | **details**           |
@@ -56,9 +56,9 @@
 | `gold`          | integer       | not null, indexed     |
 
 + `user_id` references `users`
-+ `company_id` references `stocks`
++ `stock_id` references `stocks`
 + index on `user_id`
-+ index on `company_id`
++ index on `stock_id`
  
 ## `news`
 | **column name** | **data type** | **details**           |
