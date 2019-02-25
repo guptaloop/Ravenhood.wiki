@@ -1,7 +1,7 @@
 ```js
 {
   entities: {
-    companies: {
+    stocks: {
       1: {
         id: 1,
         symbol: "LION",
