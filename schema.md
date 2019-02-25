@@ -45,7 +45,7 @@
 + `user_id` references `users`
 + `company_id` references `companies`
 + index on `user_id`
-+ index on `stock_id`
++ index on `company_id`
 
 ## `holdings`
 | **column name** | **data type** | **details**           |
@@ -56,10 +56,17 @@
 | `gold`          | integer       | not null, indexed     |
 
 + `user_id` references `users`
-+ `stock_id` references `stocks`
++ `company_id` references `stocks`
 + index on `user_id`
-+ index on `stock_id`
++ index on `company_id`
  
+## `news`
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `title`         | string        | not null              |
+| `body`          | string        | not null              |
+| `img_url`       | string        | not null              |
  
  
 **note**: all tables will have a `created_at` and `updated_at` column
