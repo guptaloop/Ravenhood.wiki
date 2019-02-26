@@ -34,11 +34,13 @@
     users: {
       1: {
         id: 1,
-        username: "Lord Robyn Arryn"
+        username: "Lord Robyn Arryn",
+        gold: 45000
       },
       2: {
         id: 2,
-        username: "Lord Petyr Baelish"
+        username: "Lord Petyr Baelish",
+        gold: 500500123
       },
     },
     trades: {
@@ -46,15 +48,19 @@
         id: 1,
         stockId: 1,
         userId: 1,
+        order_type: buy
+        share_qty: 50,
         price: 750
-        num_shares: 50
+        
       },
       2: {
         id: 2,
         stockId: 2,
         userId: 2,
+        order_type: sell
+        share_qty: -1000,
         price: 7.5
-        num_shares: 1000
+        
       },
     },
     holdings: {
