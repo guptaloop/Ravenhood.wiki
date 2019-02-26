@@ -13,7 +13,21 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 * `/`
   * `Splash`
+
 * `/login`
   * `SessionForm`
+
 * `/signup`
   * `SessionForm`
+
+* `/users/:userId`
+  * `DashboardComponent`
+  * `StockIndex`
+    * `StockIndexItem`
+
+* `/stocks/:stockSymbol`
+  * `StockShow`
+
+* `trades/new`
+  * `TradeForm`
+
