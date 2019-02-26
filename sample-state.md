@@ -46,8 +46,8 @@
     trades: {
       1: {
         id: 1,
-        stockId: 1,
         userId: 1,
+        stockId: 1,
         order_type: buy
         share_qty: 50,
         price: 750
@@ -55,26 +55,12 @@
       },
       2: {
         id: 2,
-        stockId: 2,
         userId: 2,
+        stockId: 2,
         order_type: sell
         share_qty: -1000,
         price: 7.5
         
-      },
-    },
-    holdings: {
-      1: {
-        id: 1,
-        userId: 1,
-        stockId: 1,
-        gold: 58256
-      },
-      2: {
-        id: 2,
-        userId: 2,
-        stockId: 2,
-        gold: 5825648
       },
     },
   },
