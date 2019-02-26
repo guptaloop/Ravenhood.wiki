@@ -51,7 +51,6 @@
         order_type: buy
         share_qty: 50,
         price: 750
-        
       },
       2: {
         id: 2,
@@ -60,7 +59,6 @@
         order_type: sell
         share_qty: -1000,
         price: 7.5
-        
       },
     },
   },
