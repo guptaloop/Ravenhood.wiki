@@ -2,17 +2,17 @@
 {
   entities: {
      users: {
-        1: {
-          id: 1,
-          username: "Lord Robyn Arryn",
-          gold: 45000
-        },
-        2: {
-          id: 2,
-          username: "Lord Petyr Baelish",
-          gold: 500500123
-        },
+      1: {
+        id: 1,
+        username: "Lord Robyn Arryn",
+        gold: 45000
       },
+      2: {
+        id: 2,
+        username: "Lord Petyr Baelish",
+        gold: 500500123
+      },
+    },
     stocks: {
       1: {
         id: 1,
