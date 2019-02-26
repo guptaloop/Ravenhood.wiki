@@ -1,6 +1,18 @@
 ```js
 {
   entities: {
+     users: {
+        1: {
+          id: 1,
+          username: "Lord Robyn Arryn",
+          gold: 45000
+        },
+        2: {
+          id: 2,
+          username: "Lord Petyr Baelish",
+          gold: 500500123
+        },
+      },
     stocks: {
       1: {
         id: 1,
@@ -29,18 +41,6 @@
         products: "snowshoes, wall-climbing gear, light weaponry, siege weaponry",
         employees: 10000,
         valuation: 100000
-      },
-    },
-    users: {
-      1: {
-        id: 1,
-        username: "Lord Robyn Arryn",
-        gold: 45000
-      },
-      2: {
-        id: 2,
-        username: "Lord Petyr Baelish",
-        gold: 500500123
       },
     },
     trades: {
