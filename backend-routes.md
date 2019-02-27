@@ -24,10 +24,10 @@
 * `PATCH /api/trades/:id` - edits a trade
 * `DELETE /api/trades/:id` - removes a trade
 
-### `holdings`
-* `GET /api/holdings` - returns all stocks current user's watchlist
-* `POST /api/holdings` - adds stock to current user's watchlist
-* `DELETE /api/holdings/:id` - removes stock from current user's watchlist
+### `watchedStocks`
+* `GET /api/watchedStocks` - returns all stocks current user's watchlist
+* `POST /api/watchedStocks` - adds stock to current user's watchlist
+* `DELETE /api/watchedStocks/:id` - removes stock from current user's watchlist
 
 ### `news`
 * `GET /api/news` - returns all relevant news
