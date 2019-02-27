@@ -31,3 +31,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `trades/new`
   * `TradeForm`
 
+* `watchedStocks/new`
+  * `WatchListIndex`
+
+* `news/new`
+  * `NewsFeedIndex`
