@@ -2,7 +2,7 @@ Welcome to the Robynhood wiki!
 
 # Robynhood Design Docs
 
-_placeholder for live link_
+[Live Link](https://robynhood.herokuapp.com/#/signup)
 
 * [MVP List](https://github.com/guptaloop/Robynhood/wiki/mvp-list)
 * [Schema](https://github.com/guptaloop/Robynhood/wiki/schema)
