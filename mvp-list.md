@@ -1,6 +1,6 @@
 # MVP List
 
-Robynhood, a Robinhood clone, is a Game of Thrones-themed investing application where users can trade stock in fictional companies.
+Ravenhood, a Robinhood clone, is a Game of Thrones-themed investing application where users can trade stock in fictional companies.
 
 ### 1. **Hosting on Heroku (2/26/2019)**
 
