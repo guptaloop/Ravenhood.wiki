@@ -24,7 +24,8 @@ Ravenhood, a Robinhood clone, is a Game of Thrones-themed investing application 
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 5. **Dashboard + Portfolio (3/7/2019, 2 days)**
-* Users have a dashboard showing owned stocks (portfolio holdings)
+* Users can buy / sell stocks from the asset/stock detail page
+* Users can view owned stocks (portfolio holdings) on their dashboard
 * Users have a chart for their portfolio holdings showing performance over time
 * Adequate styling
 * Smooth, bug-free navigation
