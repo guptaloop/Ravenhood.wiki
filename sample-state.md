@@ -19,7 +19,7 @@
         symbol: "LION",
         name: "Lannister Enterprises",
         about: "Lannister Enterprises has recently become the largest company the Realm has ever seen. Their ethics have come in to question in light of recent scandals.",
-        c_suite: "Cersei Lannister, Jamie Lannister"
+        ceo: "Tywin Lannister"
         founded: "era of the First Men",
         hq: "Casterly Rock",
         industry: "consumer staples, defense",
@@ -33,7 +33,7 @@
         symbol: "FREE",
         name: "Free Folk, Inc.",
         about: "Free Folk, Inc. was born out of a misunderstanding. Their business continues to shrink due to increasingly fierce competition and geographical conditions.",
-        c_suite: "Mance Rayder, Lord of Bones, Tormund Giantsbane"
+        ceo: "Mance Rayder"
         founded: "era of the First Men",
         hq: "Hardhome",
         industry: "outdoor gear, defense",
