@@ -58,13 +58,4 @@
 + index on `user_id`
 + index on `stock_id`
  
-## `news`
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `title`         | string        | not null              |
-| `body`          | string        | not null              |
-| `img_url`       | string        | not null              |
- 
- 
 **note**: all tables will have a `created_at` and `updated_at` column
