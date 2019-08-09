@@ -32,13 +32,13 @@
 + index on `symbol, unique: true`
 
 ## `holdings`
-| **column name**  | **data type** | **details**                    |
-|:-----------------|:-------------:|:-------------------------------|
-| `id`             | integer       | not null, primary key          |
-| `user_id`        | integer       | not null, indexed, foreign key |
-| `symbol`         | integer       | not null, indexed, foreign key |
-| `share_qty`      | integer       | not null                       |
-| `price`          | integer       | not null                       |
+| **column name**  | **data type** | **details**           |
+|:-----------------|:-------------:|:----------------------|
+| `id`             | integer       | not null, primary key |
+| `user_id`        | integer       | not null              |
+| `symbol`         | integer       | not null              |
+| `share_qty`      | integer       | not null              |
+| `price`          | integer       | not null              |
 
 + `user_id` references `users`
 
@@ -46,8 +46,8 @@
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
-| `user_id`       | integer       | not null, indexed     |
-| `symbol`        | integer       | not null, indexed     |
+| `user_id`       | integer       | not null              |
+| `symbol`        | integer       | not null              |
 
 + `user_id` references `users`
 + index on `[:user_id`, `:symbol], unique: true`
