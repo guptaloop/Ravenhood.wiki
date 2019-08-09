@@ -31,20 +31,16 @@
 
 + index on `symbol, unique: true`
 
-## `trades`
+## `holdings`
 | **column name**  | **data type** | **details**                    |
 |:-----------------|:-------------:|:-------------------------------|
 | `id`             | integer       | not null, primary key          |
 | `user_id`        | integer       | not null, indexed, foreign key |
-| `stock_id`       | integer       | not null, indexed, foreign key |
-| `order_type`     | string        | not null                       |
+| `symbol`         | integer       | not null, indexed, foreign key |
 | `share_qty`      | integer       | not null                       |
 | `price`          | integer       | not null                       |
 
 + `user_id` references `users`
-+ `stock_id` references `stock`
-+ index on `user_id`
-+ index on `stock_id`
 
 ## `watchedStocks`
 | **column name** | **data type** | **details**           |
@@ -54,6 +50,6 @@
 | `symbol`        | integer       | not null, indexed     |
 
 + `user_id` references `users`
-+ index on [`:user_id`, `:symbol`], `unique: true`
++ index on `[:user_id`, `:symbol], unique: true`
  
 **note**: all tables will have a `created_at` and `updated_at` column
