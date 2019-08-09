@@ -55,7 +55,6 @@
 
 + `user_id` references `users`
 + `stock_id` references `stocks`
-+ index on `user_id`
-+ index on `stock_id`
++ index on [`:user_id`, `:stock_id`], unique: true
  
 **note**: all tables will have a `created_at` and `updated_at` column
