@@ -36,7 +36,7 @@
 |:-----------------|:-------------:|:----------------------|
 | `id`             | integer       | not null, primary key |
 | `user_id`        | integer       | not null              |
-| `symbol`         | integer       | not null              |
+| `symbol`         | string        | not null              |
 | `share_qty`      | integer       | not null              |
 | `price`          | integer       | not null              |
 
@@ -47,7 +47,7 @@
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
 | `user_id`       | integer       | not null              |
-| `symbol`        | integer       | not null              |
+| `symbol`        | string        | not null              |
 
 + `user_id` references `users`
 + index on `[:user_id`, `:symbol], unique: true`
