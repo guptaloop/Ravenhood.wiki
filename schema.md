@@ -38,7 +38,7 @@
 | `user_id`        | integer       | not null              |
 | `symbol`         | string        | not null              |
 | `share_qty`      | integer       | not null              |
-| `price`          | integer       | not null              |
+| `price`          | float         | not null              |
 
 + `user_id` references `users`
 
