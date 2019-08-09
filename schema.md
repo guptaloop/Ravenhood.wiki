@@ -51,10 +51,9 @@
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
 | `user_id`       | integer       | not null, indexed     |
-| `stock_id`      | integer       | not null, indexed     |
+| `symbol`        | integer       | not null, indexed     |
 
 + `user_id` references `users`
-+ `stock_id` references `stocks`
-+ index on [`:user_id`, `:stock_id`], unique: true
++ index on [`:user_id`, `:symbol`], `unique: true`
  
 **note**: all tables will have a `created_at` and `updated_at` column
