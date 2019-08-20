@@ -39,5 +39,3 @@ Ravenhood, a Robinhood clone, is a Game of Thrones-themed investing application 
 * Adequate and appropriate seeds to demonstrate the feature
 
 ### 7. **Production README**
-* deploy to Heroku
-* seed database with 20+ companies
